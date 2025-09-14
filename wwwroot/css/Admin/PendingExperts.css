@@ -1,0 +1,225 @@
+﻿/* ====== Chips ====== */
+.chip-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    flex: 0 0 36px;
+    background: var(--secondary-green,#4a7c59);
+    box-shadow: 0 4px 10px rgba(0,0,0,.12)
+}
+
+    .chip-icon i {
+        color: #fff !important;
+        font-size: 16px
+    }
+
+.chip-sm {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px
+}
+
+/* ====== Stats fila ====== */
+.stats-row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px
+}
+
+    .stats-row .stat-card {
+        min-width: 200px
+    }
+
+    .stats-row::-webkit-scrollbar {
+        height: 8px
+    }
+
+    .stats-row::-webkit-scrollbar-thumb {
+        background: #dfe8df;
+        border-radius: 999px
+    }
+
+.stat-card .stat-icon {
+    background: #4a7c59
+}
+
+    .stat-card .stat-icon i {
+        color: #fff
+    }
+
+/* ====== Tabla ====== */
+.pacho-table-wrap {
+    overflow-x: auto
+}
+
+table.pacho-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0
+}
+
+.pacho-table thead th {
+    background: #2f5d46;
+    color: #fff;
+    font-weight: 800;
+    padding: .65rem .8rem;
+    border: 0
+}
+
+.pacho-table tbody tr {
+    background: #fff;
+    transition: background .12s ease
+}
+
+    .pacho-table tbody tr:hover {
+        background: #f8fbf8
+    }
+
+.pacho-table td {
+    padding: .55rem .7rem;
+    vertical-align: middle;
+    border-top: 1px solid #e7eee8;
+    font-size: .9rem
+}
+
+.marker {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #6fb346;
+    display: inline-block;
+    margin-right: .55rem;
+    box-shadow: 0 0 0 2px #e8f2ea inset
+}
+
+.pacho-name {
+    font-weight: 700;
+    color: #243a2b
+}
+
+.text-muted-slim {
+    color: #5d6a60;
+    font-size: .85rem
+}
+
+.truncate {
+    max-width: 280px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+/* ====== Pills ====== */
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .2rem .5rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: .78rem;
+    border: 1px solid #e3ebe4;
+    background: #f9fbf9;
+    color: #2f6f45
+}
+
+    .pill.aprob {
+        background: #eaf6ff;
+        color: #135f8a;
+        border-color: #d7eaf8
+    }
+
+    .pill.reprob {
+        background: #fdecec;
+        color: #a32626;
+        border-color: #f6d3d3
+    }
+
+    .pill.pend {
+        background: #fff6e5;
+        color: #8a5a00;
+        border-color: #ffe6bd
+    }
+
+/* ====== Badges ====== */
+.badge-status {
+    padding: .18rem .45rem;
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 800
+}
+
+.badge-on {
+    background: #e6f7ec;
+    color: #2e7d32
+}
+
+.badge-off {
+    background: #eef1f4;
+    color: #5e6a75
+}
+
+/* ====== Botonera UNA SOLA LÍNEA ====== */
+.actions-cell {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: nowrap
+}
+
+.btn-compact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 32px;
+    padding: 0 .55rem;
+    border-radius: 8px;
+    font-size: .78rem;
+    line-height: 1;
+    white-space: nowrap;
+    vertical-align: middle;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,.08);
+    color: #fff
+}
+
+    .btn-compact i {
+        font-size: .8rem;
+        color: #fff
+    }
+
+.btn-prim {
+    background: linear-gradient(135deg,#6fb346,#4a7c59)
+}
+
+.btn-dangerP {
+    background: #c03b3b
+}
+
+.btn-infoP {
+    background: #1679a6
+}
+
+.btn-accent {
+    background: #3b6b53
+}
+
+/* ====== Responsive: solo íconos en pantallas pequeñas ====== */
+@@media (max-width:576px) {
+    .btn-compact span {
+        display: none
+    }
+
+    .btn-compact {
+        min-width: 32px;
+        padding: 0 .4rem
+    }
+}
